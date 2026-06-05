@@ -44,36 +44,19 @@ TaskFlowPro
     ├── src
     └── App.jsx
 ```
-
-## Screenshots
+## Project Screenshots
 
 ### Dashboard
 
-Displays:
-- Projects
-- Team Members
-- Tasks
-- Task Status
-- Comments
+![Dashboard](screenshots/dashboard.png)
 
-## Installation
+### Projects API
 
-### Backend
+![Projects API](screenshots/projects-api.png)
 
-```bash
-cd backend
-npm install
-npm start
-```
+### Tasks API
 
-### Frontend
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
+![Tasks API](screenshots/tasks-api.png)
 ## Author
 
 Shamithri Gowravarapu
