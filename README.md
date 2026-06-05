@@ -79,16 +79,3 @@ npm run dev
 Shamithri Gowravarapu
 
 CodeAlpha Internship Project
-## Project Screenshots
-
-### Dashboard
-
-![Dashboard](screenshots/dashboard.png)
-
-### Projects API
-
-![Projects API](screenshots/projects-api.png)
-
-### Tasks API
-
-![Tasks API](screenshots/tasks-api.png)
